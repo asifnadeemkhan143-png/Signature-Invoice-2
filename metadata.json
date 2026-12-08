@@ -1,0 +1,6 @@
+{
+  "name": "Signature Invoice",
+  "description": "Offline distributor billing and invoice management workspace with PKR pricing, shop ledger, A4/80mm PDF export, and Android Studio Kotlin source package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
